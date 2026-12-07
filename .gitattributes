@@ -1,0 +1,10 @@
+# Keep the bytes of manufacturer documents, model descriptions and calibration data.
+* -text
+/README.md text eol=lf
+/hardware/README.md text eol=lf
+/sdk/README.md text eol=lf
+/models/README.md text eol=lf
+*.STL binary
+*.pdf binary
+*.pptx binary
+*.png binary
